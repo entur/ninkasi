@@ -20,11 +20,11 @@
     "@emotion/styled": "11.14.1",
     "@mui/icons-material": "9.6.0",
     "@mui/material": "9.6.0",
-    "@mui/x-date-pickers": "9.18.0",
+    "@mui/x-date-pickers": "9.19.0",
     "@reduxjs/toolkit": "2.16.0",
     "axios": "1.22.0",
     "chai": "6.3.0",
-    "chart.js": "4.6.2",
+    "chart.js": "4.6.3",
     "date-fns": "4.4.0",
     "duration-fns": "3.0.2",
     "file-saver": "2.0.5",
@@ -58,7 +58,7 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@testing-library/jest-dom": "7.0.1",
     "@types/node": "25.9.12",
     "@types/react": "19.3.3",
@@ -67,9 +67,9 @@
     "@vitest/coverage-v8": "4.1.11",
     "husky": "9.1.7",
     "jsdom": "31.0.1",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vitest": "4.1.11"
   }
 }
