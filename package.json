@@ -33,10 +33,10 @@
     "react": "19.3.1",
     "react-chartjs-2": "5.3.1",
     "react-dom": "19.3.1",
-    "react-dropzone": "20.2.1",
+    "react-dropzone": "20.2.3",
     "react-oidc-context": "3.3.1",
     "react-redux": "9.3.1",
-    "react-router-dom": "7.18.7",
+    "react-router-dom": "7.18.8",
     "redux": "5.0.1",
     "uuid": "14.0.3"
   },
@@ -58,7 +58,7 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@testing-library/jest-dom": "7.0.1",
     "@types/node": "25.9.13",
     "@types/react": "19.3.3",
@@ -66,10 +66,10 @@
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-v8": "4.1.11",
     "husky": "9.1.7",
-    "jsdom": "31.0.1",
+    "jsdom": "31.3.0",
     "lint-staged": "17.7.0",
     "typescript": "7.0.2",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vitest": "4.1.11"
   }
 }
